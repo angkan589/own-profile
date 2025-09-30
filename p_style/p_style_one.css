@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans-normal {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300px;
+  font-style: normal;
+}
+
+.header {
+  background-image: url(/portfolio-resources/images/developer.png),url(/portfolio-resources/images/header_bg.png);
+  background-repeat: no-repeat;
+  background-position: top left, bottom right;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav_title {
+  font-weight: bolder;
+  font-size: 45px;
+  margin-left: 230px;
+}
+
+.r {
+  color: #FD6E0A;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin-right: 50px;
+}
+
+nav ul a {
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+}
+
+.head-intro {
+  display: flex;
+  justify-content: space-between;
+}
+
+.banner {
+  max-width: 580px;
+  margin: 0px 35px 0px 230px;
+}
+
+.img1 {
+  width: 584px;
+  height: 676px;
+}
+
+.head1 {
+  font-weight: 400;
+  font-size: 45px;
+  color: #474747;
+}
+
+.head2 {
+  font-weight: bold;
+  font-size: 85px;
+  color: black;
+}
+
+.intro {
+  font-weight: normal;
+  font-size: 18px;
+  color: #757575;
+}
+
+.head-btn {
+  display: flex;
+  gap: 25px;
+}
+
+.bnt1 {
+  background-color: #FD6E0A;
+  font-weight: bold;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  border: none;
+}
+
+.btn2 {
+  background-color: white;
+  color: #FD6E0A;
+  border-color: #FD6E0A;
+  border-radius: 5px;
+  padding: 9px 25px;
+}
