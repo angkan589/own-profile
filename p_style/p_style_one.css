@@ -1,101 +1,264 @@
 @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-
 .work-sans-normal {
   font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight: 300px;
   font-style: normal;
 }
-
 .header {
-  background-image: url(/portfolio-resources/images/developer.png),url(/portfolio-resources/images/header_bg.png);
+  background-image: url(Portfolio/images/developer.png),url(Portfolio/images/header_bg.png);
   background-repeat: no-repeat;
   background-position: top left, bottom right;
 }
-
 nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-
 .nav_title {
   font-weight: bolder;
   font-size: 45px;
   margin-left: 230px;
 }
-
 .r {
   color: #FD6E0A;
 }
-
 nav ul {
   display: flex;
   align-items: center;
 }
-
 nav ul li {
   list-style: none;
   margin-right: 50px;
 }
-
 nav ul a {
   text-decoration: none;
   font-size: 18px;
   color: black;
 }
-
 .head-intro {
   display: flex;
   justify-content: space-between;
 }
-
 .banner {
   max-width: 580px;
   margin: 0px 35px 0px 230px;
 }
-
 .img1 {
   width: 584px;
   height: 676px;
 }
-
 .head1 {
   font-weight: 400;
   font-size: 45px;
   color: #474747;
 }
-
 .head2 {
   font-weight: bold;
   font-size: 85px;
   color: black;
 }
-
 .intro {
   font-weight: normal;
   font-size: 18px;
   color: #757575;
 }
-
 .head-btn {
   display: flex;
   gap: 25px;
 }
-
 .bnt1 {
   background-color: #FD6E0A;
-  font-weight: bold;
+  font-weight: bolder;
+  font-size: 15px;
   color: white;
   padding: 10px 25px;
   border-radius: 5px;
   border: none;
+  width: 150px;
+  height: 50px;
 }
-
 .btn2 {
   background-color: white;
   color: #FD6E0A;
   border-color: #FD6E0A;
   border-radius: 5px;
   padding: 9px 25px;
+}
+main{
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.bg{
+  background-color: #FFF8F3;
+}
+.bg1{
+  background-color: white;
+  border: 1px solid #333;
+}
+.about{
+  margin-top: 130px;
+  border-radius: 10px;
+  padding: 130px 150px;
+  margin-bottom: 10px;
+}
+.section-title{
+  font-weight: bold;
+  font-size: 35px;
+  width: 827px;
+  height: 48px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.section-description{
+  font-size: 18px;
+  font-weight: normal;
+  color: #757575;
+  width: 827px;
+  height: 48px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+.about-items{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.item{
+  text-align: center;
+  width: 200px;
+}
+.item-title{
+  font-weight: 20px;
+  color: #757575;
+  margin-bottom: 10px;
+}
+.item-description{
+  font-size: 20px;
+  font-weight: bold;
+  color: #474747;
+  text-align: center;
+  margin-top: 10px;
+}
+.about2{
+  margin-top: 0 ;
+  border-radius: 10px;
+  padding: 130px 150px;
+  margin-bottom: 50px;
+}
+.about-items2{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 24px;
+}
+.item2{
+  width: 267px;
+  height: 377px;
+  border: 0px solid #ccc;
+  padding: 20px;
+  box-shadow: 0px 6px 50px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  background-color: white;
+}
+.item2 p{
+  font-size: 16px;
+  font-weight: normal;
+  color: #757575;
+}
+.head3{
+  font-weight: bold;
+  font-size: 35px;
+  margin-bottom: 100px;
+}
+.heading{
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.info h4{
+  font-weight: bold;
+  font-size: 25px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+.info h6{
+  font-weight:450;
+  font-size: 20px;
+  color: #757575;
+  margin-top: 0px;
+  margin-bottom: 20px;
+}
+.info p{
+  font-weight: normal;
+  font-size: 16px;
+  color: #757575;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.line{
+  margin: 30px 0px;
+}
+.btn3{
+  margin-top: 50px;
+  background-color: #FD6E0A;
+  font-weight: bolder;
+  font-size: 15px;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  border: none;
+  width: 150px;
+  height: 50px;
+}
+.info div{
+  width: 511px;
+  height: 175px;
+}
+.summary {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 50px 0;
+  text-align: center;
+}
+.about-self{
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+}
+footer{
+  padding: 130px 230px;
+}
+.foot{
+  display: flex;
+  justify-content: space-between;
+}
+.foot-item{
+  width: 50%;
+}
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+form input{
+  width: 461;
+  height: 64;
+  box-sizing: border-box;
+}
+footer input[type="text"]{
+  width: 461px;
+  height: 64px;
+  background-color: white;
+  width: 100%;
+  border: none;
+  padding: 10px 20px;
+}
+footer textarea{
+  width: 461px;
+  height: 180px;
+  background-color: white;
+  width: 93%;
+  border: none;
+  padding: 10px 20px;
 }
